@@ -1,0 +1,135 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+    background: #f6f3ff;
+    border-bottom: 5px solid #3b2a63;
+  }
+.navbar ul {
+    display: flex;
+    gap: 40px;
+    font-family: "Inknut Antiqua";
+    list-style: none;
+    cursor: pointer;
+    margin-top: 30px;
+  }
+
+/*Mobile Nav */
+.mobile-navbar {
+    width: 20%;
+    display: none;
+}
+.mobile-container {
+    display: flex;
+    padding: 10px;
+    width: 100%;
+}
+.hamburger img {
+    width: 150%;
+    margin-bottom: 40px;
+}
+.mobile-navbar .mobile-navigations {
+    left: 0;
+    top: 80px;
+    position: absolute;
+    color: #FFFFFF;
+    background: #3b2a63;
+    border-radius: 2px;
+    padding-left: 100px;
+    width: 40%;
+    z-index: 9;
+    transform: translateX(-100%);
+    opacity: 0;
+    transition: all 0.5s ease-in-out;
+    height: 800px;
+}
+.toggle-nav {
+    transform: translateX(0) !important;
+    opacity: 1 !important;
+}
+.mobile-navbar .mobile-logo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin-left: 20%;
+    margin-right: 5%;
+}
+.mobile-navigations .sign {
+    padding-bottom: 20px;
+    border-bottom: 1px solid #C4C4C4;
+}
+.mobile-navigations .sign div {
+    margin-bottom: 15px;
+}
+@media screen and (max-width: 768px) {
+    /* Mobile layout: center logo and show hamburger above it */
+    .mobile-navbar {
+        display: block;
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        pointer-events: none;
+    }
+    /* Place hamburger and logo on same row, left-aligned */
+    .mobile-container {
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        padding-top: 6px;
+        pointer-events: auto;
+        width: auto;
+    }
+    .hamburger {
+        position: absolute;
+        left: 12px;
+        top: 25px;
+        transform: none;
+        display: flex;
+        align-items: center;
+        pointer-events: auto;
+    }
+    .hamburger img {
+        width: 26px;
+        height: auto;
+        margin-bottom: 0;
+        cursor: pointer;
+    }
+
+    /* Center the logo on mobile while hamburger stays pinned left */
+    .navbar {
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        padding: 12px 12px;
+    }
+    .navbar ul {
+        display: none;
+    }
+    .navbar img {
+        max-width: 140px;
+        margin: 0 auto;
+        display: block;
+        position: relative;
+        z-index: 2;
+    }
+
+    /* Make mobile navigation panel full-width under the logo */
+    .mobile-navbar .mobile-navigations {
+        left: 0;
+        top: 64px;
+        position: absolute;
+        color: #FFFFFF;
+        background: #3b2a63;
+        border-radius: 2px;
+        padding-left: 20px;
+        width: 1000%;
+        z-index: 9;
+        transform: translateX(-100%);
+        opacity: 0;
+        transition: all 0.5s ease-in-out;
+        height: auto;
+    }
+}
+  

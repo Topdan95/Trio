@@ -1,0 +1,119 @@
+.footer {
+    background: #3b2a63;
+    color: #FFFFFF;
+    padding: 40px 20px;
+  }
+.footer-logo {
+    margin-left: 500px;
+    margin-top: -50px;
+    margin-bottom: -15px;
+  }
+.footer hr {
+    border: 2.5px solid #ffffff;
+    margin-bottom: 30px;
+  }
+.footer-content {
+    max-width: 1100px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+  }
+.footer-content h4 {
+    margin-bottom: 10px;
+    font-family: "Inter";
+    margin-left: 100px;
+  }
+.footer-content p {
+    font-size: 0.9rem;
+    margin: 0;
+    padding: 15px 0;
+    opacity: 0.85;
+    font-family: "Inter";
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: 100px;
+  }
+.footer-content p img {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+  }
+
+/* Tablet (768px - 1024px) */
+@media (max-width: 1024px) {
+  .footer {
+    padding: 30px 20px;
+  }
+  .footer-logo {
+    margin-left: 0;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  .footer-content {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  /* Remove large left offsets on tablet */
+  .footer-content h4 {
+    margin-left: 0;
+    text-align: left;
+  }
+  .footer-content p {
+    margin-left: 0;
+    padding-left: 0;
+    justify-content: flex-start;
+  }
+}
+
+/* Mobile (up to 768px) */
+@media (max-width: 768px) {
+  .footer {
+    padding: 25px 15px;
+  }
+  .footer-logo {
+    margin-left: 0;
+    margin-top: 0;
+    margin-bottom: 15px;
+    text-align: center;
+  }
+  .footer hr {
+    margin-bottom: 20px;
+  }
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    max-width: none;
+    padding: 0 12px;
+    text-align: center;
+  }
+  .footer-content h4 {
+    font-size: 1rem;
+    margin-left: 0;
+    text-align: center;
+  }
+  .footer-content p {
+    font-size: 0.85rem;
+    margin-left: 0;
+    padding-left: 0;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+}
+
+/* Small Mobile (up to 480px) */
+@media (max-width: 480px) {
+  .footer {
+    padding: 20px 10px;
+  }
+  .footer-content h4 {
+    font-size: 0.9rem;
+  }
+  .footer-content p {
+    font-size: 0.8rem;
+  }
+}
+
+  

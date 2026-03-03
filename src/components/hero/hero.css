@@ -1,0 +1,121 @@
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  padding: 15px;
+  gap: 24px;
+    border-bottom: 10px solid #3b2a63;
+  }
+.hero-text h1 {
+    font-size: 5.1rem;
+    color: #3b2a63;
+    font-family: "Dancing Script";
+    margin-left: 50px;
+  }
+.hero-text h2 {
+    font-size: 5.0rem;
+    margin: 15px 0;
+    color: #6b5c2e;
+    font-family: "Lustria";
+    margin-left: 50px;
+  }
+.hero button {
+    padding: 12px 20px;
+    background: #3b2a63;
+    color: white;
+    font-family: "Inknut Antiqua";
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-left: 50px;
+  }
+
+/* Tablet (768px - 1024px) */
+@media (max-width: 1024px) {
+  .hero {
+    flex-direction: column;
+    padding: 20px;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+  }
+  .hero-text h1 {
+    font-size: 3.5rem;
+    margin-left: 0;
+    text-align: center;
+  }
+  .hero-text h2 {
+    font-size: 3rem;
+    margin-left: 0;
+    text-align: center;
+  }
+  .hero button {
+    margin-left: 0;
+    margin-top: 20px;
+    display: inline-block;
+    margin-left: 0;
+  }
+  .hero img {
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    margin-top: 6px;
+  }
+}
+
+/* Mobile (up to 768px) */
+@media (max-width: 768px) {
+  .hero {
+    padding: 12px;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+  }
+  .hero-text {
+    width: 100%;
+    display: block;
+  }
+  .hero-text h1 {
+    font-size: 2.2rem;
+    margin-left: 0;
+    line-height: 1.05;
+  }
+  .hero-text h2 {
+    font-size: 1.6rem;
+    margin-left: 0;
+    margin-top: 6px;
+  }
+  .hero button {
+    padding: 10px 16px;
+    margin-left: 0;
+    font-size: 0.95rem;
+    width: auto;
+  }
+  .hero img {
+    width: 100%;
+    max-width: 360px;
+    height: auto;
+    margin-top: 6px;
+  }
+}
+
+/* Small Mobile (up to 480px) */
+@media (max-width: 480px) {
+  .hero-text h1 {
+    font-size: 1.6rem;
+  }
+  .hero-text h2 {
+    font-size: 1.2rem;
+    margin: 8px 0;
+  }
+  .hero button {
+    padding: 8px 12px;
+    font-size: 0.85rem;
+    width: 100%;
+    max-width: 260px;
+  }
+  .hero img {
+    max-width: 280px;
+  }
+}
